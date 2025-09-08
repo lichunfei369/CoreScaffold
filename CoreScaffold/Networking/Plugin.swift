@@ -7,6 +7,7 @@
 
 import Foundation
 import Moya
+import UIKit
 
 /// 令牌插件 - 自动添加认证令牌到请求头
 final class TokenPlugin: PluginType {
